@@ -20,10 +20,10 @@
 
 I'm **Berkah Yanuar Zulhiansyah**, a students at **Institut Teknologi Bandung**. I am a passionate coders
 
-- 🔐 Interested in **React Native, Matplotlib, Expo Go**.
-- 🐍 Building with **Python and Javascript**.
+- 🔐 Interested in **React Native, Tauri, Expo Go**.
+- 🐍 Building with **Python and Javascript (PHP soon)**.
 - 🐧 Learning through **build-your-own-x**.
-- ⚙️ Enjoy building an interactive gamified web app.
+- ⚙️ Enjoy building and exploring through vibe coding.
 
 ## ✦ GitHub Analytics
 
