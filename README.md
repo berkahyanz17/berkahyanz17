@@ -32,7 +32,7 @@ I'm **Berkah Yanuar Zulhiansyah**, a students at **Institut Teknologi Bandung**.
     <img src="https://github-stats-extended.vercel.app/api?username=berkahyanz17&show_icons=true&include_all_commits=true&hide_rank=true&theme=github_dark&hide_border=true" width="49%" alt="GitHub Statistics" />
   </a>
   <a href="https://github.com/berkahyanz17">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=berkahyanz17&layout=compact&langs_count=6&theme=github_dark&hide_border=true" width="49%" alt="Most Used Languages" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=berkahyanz17&layout=compact&langs_count=6&theme=github_dark&hide_border=true&v=2" width="49%" alt="Most Used Languages" />
   </a>
 </p>
 
