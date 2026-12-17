@@ -18,12 +18,12 @@
 
 ## ✦ About Me
 
-I'm **Berkah Yanuar Zulhiansyah**, a students at **Institut Teknologi Bandung**. I am a passionate coders
+I'm **Berkah Yanuar Zulhiansyah**, a students at **Institut Teknologi Bandung**. I am a passionate rust larpers
 
-- 🔐 Interested in **React Native, Tauri, Expo Go**.
-- 🐍 Building with **Python and Javascript (PHP soon)**.
-- 🐧 Learning through **build-your-own-x**.
-- ⚙️ Enjoy building and exploring through vibe coding.
+- 🔐 Interested in **Optimization with Rust**.
+- 🐍 Building with **Rust Tauri & Laravel**.
+- 🐧 Learning through **build-your-own-x, letsgetrusty**.
+- ⚙️ Enjoy building and exploring through **rust-anything**.
 
 ## ✦ GitHub Analytics
 
